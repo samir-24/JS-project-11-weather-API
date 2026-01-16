@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.weather-box {
+    background: rgba(255, 255, 255, 0.1); 
+    backdrop-filter: blur(10px); 
+    width: 350px;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    transition: transform 0.3s;
+}
+
+.weather-box:hover {
+    transform: translateY(-5px);
+}
+
+.weather-box h2 {
+    margin-bottom: 20px;
+    color: #00f2fe; 
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: 1px solid #555;
+    outline: none;
+    font-size: 16px;
+    background: rgba(255,255,255,0.1);
+    color: white;
+    transition: border 0.3s, background 0.3s;
+}
+
+input::placeholder {
+    color: #ccc;
+}
+
+input:focus {
+    border: 2px solid #00f2fe;
+    background: rgba(255,255,255,0.2);
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background: #00f2fe;
+    color: #0f2027;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s, color 0.3s;
+}
+
+button:hover {
+    background: #00bcd4;
+    color: white;
+}
+
+img {
+    width: 100px;
+    margin: 15px 0;
+}
+
+.output h1 {
+    font-size: 50px;
+    color: white;
+}
+
+.output h3 {
+    font-size: 22px;
+    color: #00f2fe;
+}
+
+.output p {
+    font-size: 18px;
+    color: #ccc;
+    margin: 5px 0;
+}
